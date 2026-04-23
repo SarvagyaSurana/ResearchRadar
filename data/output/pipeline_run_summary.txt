@@ -1,0 +1,31 @@
+============================================================
+  RESEARCHRADAR — PIPELINE RUN SUMMARY
+  2026-04-24 00:41:12
+============================================================
+
+  Total reports processed : 36
+  Avg quality score       : 69.0 / 100
+  Good quality records    : 0
+  Fair quality records    : 36
+  Poor quality records    : 0
+  Records with anomalies  : 7
+
+  Rating Distribution:
+  ------------------------------
+    Underperform         8
+    Hold                 8
+    Strong Buy           5
+    Outperform           5
+    Neutral              4
+    Sell                 3
+    Buy                  3
+
+  Unique tickers found    : 20
+  Tickers: AAPL, AMZN, BRK, CVX, GOOGL, GS, HD, JNJ, JPM, MA, META, MSFT, NVDA, PFE, PG, TSLA, TTM, UNH, WMT, XOM
+
+  Output Files:
+    CSV  : C:\Users\Sarva\OneDrive\Desktop\ResearchRadar\data\output\research_reports_clean.csv
+    JSON : C:\Users\Sarva\OneDrive\Desktop\ResearchRadar\data\output\research_reports_clean.json
+    DB   : C:\Users\Sarva\OneDrive\Desktop\ResearchRadar\data\output\research_radar.db
+
+============================================================

@@ -1,0 +1,37 @@
+source_file,date,ticker,price_target,rating,eps,revenue,pe_ratio,market_cap,text_length,fields_extracted,_imputed_fields,_anomaly_price_target,_anomaly_count,_quality_field_score,_quality_anomaly_score,_quality_text_score,quality_score,quality_label,_pipeline_run_at
+report_001_JPM.pdf,2022-07-21,JPM,146.57,Underperform,,,,,840,4,eps;revenue;pe_ratio;market_cap;,False,0,30.0,25,15,70.0,Fair,2026-04-24T00:41:12.292271
+report_006_CVX.pdf,2024-11-24,CVX,97.94,Neutral,,,,,793,4,eps;revenue;pe_ratio;market_cap;,False,0,30.0,25,15,70.0,Fair,2026-04-24T00:41:12.292271
+report_014_XOM.pdf,2022-04-25,XOM,93.69,Strong Buy,,,,,814,4,eps;revenue;pe_ratio;market_cap;,False,0,30.0,25,15,70.0,Fair,2026-04-24T00:41:12.292271
+report_014_CVX.pdf,2026-02-13,CVX,106.14,Hold,,,,,810,4,eps;revenue;pe_ratio;market_cap;,False,0,30.0,25,15,70.0,Fair,2026-04-24T00:41:12.292271
+report_013_WMT.pdf,2025-01-16,WMT,111.63,Strong Buy,,,,,806,4,eps;revenue;pe_ratio;market_cap;,False,0,30.0,25,15,70.0,Fair,2026-04-24T00:41:12.292271
+report_012_JPM.pdf,2022-07-01,JPM,184.26,Hold,,,,,801,4,eps;revenue;pe_ratio;market_cap;,False,0,30.0,25,15,70.0,Fair,2026-04-24T00:41:12.292271
+report_012_GOOGL.pdf,2023-04-21,GOOGL,86.64,Hold,,,,,795,4,eps;revenue;pe_ratio;market_cap;,False,0,30.0,25,15,70.0,Fair,2026-04-24T00:41:12.292271
+report_011_MA.pdf,2025-11-27,MA,86.48,Strong Buy,,,,,814,4,eps;revenue;pe_ratio;market_cap;,False,0,30.0,25,15,70.0,Fair,2026-04-24T00:41:12.292271
+report_011_JNJ.pdf,2026-03-03,JNJ,96.65,Underperform,,,,,838,4,eps;revenue;pe_ratio;market_cap;,False,0,30.0,25,15,70.0,Fair,2026-04-24T00:41:12.292271
+report_009_BRK.pdf,2022-02-26,BRK,105.63,Outperform,,,,,805,4,eps;revenue;pe_ratio;market_cap;,False,0,30.0,25,15,70.0,Fair,2026-04-24T00:41:12.292271
+report_008_META.pdf,2024-06-25,META,103.39,Strong Buy,,,,,801,4,eps;revenue;pe_ratio;market_cap;,False,0,30.0,25,15,70.0,Fair,2026-04-24T00:41:12.292271
+report_008_GS.pdf,2022-03-25,GS,94.33,Hold,,,,,776,4,eps;revenue;pe_ratio;market_cap;,False,0,30.0,25,15,70.0,Fair,2026-04-24T00:41:12.292271
+report_007_HD.pdf,2024-03-04,HD,105.06,Outperform,,,,,801,4,eps;revenue;pe_ratio;market_cap;,False,0,30.0,25,15,70.0,Fair,2026-04-24T00:41:12.292271
+report_001_META.pdf,2023-12-30,META,93.77,Strong Buy,,,,,819,4,eps;revenue;pe_ratio;market_cap;,False,0,30.0,25,15,70.0,Fair,2026-04-24T00:41:12.292271
+report_006_V.pdf,2025-04-19,TTM,85.9,Outperform,,,,,803,4,eps;revenue;pe_ratio;market_cap;,False,0,30.0,25,15,70.0,Fair,2026-04-24T00:41:12.292271
+report_007_AAPL.pdf,2023-07-30,AAPL,211.63,Hold,,,,,804,4,eps;revenue;pe_ratio;market_cap;,False,0,30.0,25,15,70.0,Fair,2026-04-24T00:41:12.292271
+report_003_PG.pdf,2024-04-26,PG,110.85,Sell,,,,,806,4,eps;revenue;pe_ratio;market_cap;,False,0,30.0,25,15,70.0,Fair,2026-04-24T00:41:12.292271
+report_005_PFE.pdf,2022-05-26,PFE,87.01,Underperform,,,,,817,4,eps;revenue;pe_ratio;market_cap;,False,0,30.0,25,15,70.0,Fair,2026-04-24T00:41:12.292271
+report_001_WMT.pdf,2023-09-13,WMT,89.76,Underperform,,,,,831,4,eps;revenue;pe_ratio;market_cap;,False,0,30.0,25,15,70.0,Fair,2026-04-24T00:41:12.292271
+report_002_AMZN.pdf,2024-11-24,AMZN,101.34,Outperform,,,,,853,4,eps;revenue;pe_ratio;market_cap;,False,0,30.0,25,15,70.0,Fair,2026-04-24T00:41:12.292271
+report_002_HD.pdf,2022-10-04,HD,103.71,Buy,,,,,795,4,eps;revenue;pe_ratio;market_cap;,False,0,30.0,25,15,70.0,Fair,2026-04-24T00:41:12.292271
+report_002_UNH.pdf,2023-09-27,UNH,95.07,Underperform,,,,,841,4,eps;revenue;pe_ratio;market_cap;,False,0,30.0,25,15,70.0,Fair,2026-04-24T00:41:12.292271
+report_003_GS.pdf,2024-04-15,GS,114.53,Buy,,,,,781,4,eps;revenue;pe_ratio;market_cap;,False,0,30.0,25,15,70.0,Fair,2026-04-24T00:41:12.292271
+report_003_HD.pdf,2023-12-10,HD,110.52,Hold,,,,,805,4,eps;revenue;pe_ratio;market_cap;,False,0,30.0,25,15,70.0,Fair,2026-04-24T00:41:12.292271
+report_015_MA.pdf,2023-07-08,MA,95.23,Sell,,,,,796,4,eps;revenue;pe_ratio;market_cap;,False,0,30.0,25,15,70.0,Fair,2026-04-24T00:41:12.292271
+report_004_AMZN.pdf,2022-06-19,AMZN,108.81,Buy,,,,,812,4,eps;revenue;pe_ratio;market_cap;,False,0,30.0,25,15,70.0,Fair,2026-04-24T00:41:12.292271
+report_004_PG.pdf,2024-11-25,PG,99.35,Hold,,,,,838,4,eps;revenue;pe_ratio;market_cap;,False,0,30.0,25,15,70.0,Fair,2026-04-24T00:41:12.292271
+report_004_UNH.pdf,2025-11-08,UNH,87.21,Neutral,,,,,832,4,eps;revenue;pe_ratio;market_cap;,False,0,30.0,25,15,70.0,Fair,2026-04-24T00:41:12.292271
+report_005_AMZN.pdf,2022-05-01,AMZN,113.26,Sell,,,,,815,4,eps;revenue;pe_ratio;market_cap;,False,0,30.0,25,15,70.0,Fair,2026-04-24T00:41:12.292271
+report_010_XOM.pdf,2023-10-27,XOM,989.43,Underperform,,,,,824,4,eps;revenue;pe_ratio;market_cap;,True,1,30.0,20,15,65.0,Fair,2026-04-24T00:41:12.292271
+report_010_V.pdf,2023-06-29,TTM,1245.86,Underperform,,,,,817,4,eps;revenue;pe_ratio;market_cap;,True,1,30.0,20,15,65.0,Fair,2026-04-24T00:41:12.292271
+report_009_MSFT.pdf,2025-01-31,MSFT,378.02,Hold,,,,,799,4,eps;revenue;pe_ratio;market_cap;,True,1,30.0,20,15,65.0,Fair,2026-04-24T00:41:12.292271
+report_013_NVDA.pdf,2023-01-26,NVDA,944.87,Neutral,,,,,792,4,eps;revenue;pe_ratio;market_cap;,True,1,30.0,20,15,65.0,Fair,2026-04-24T00:41:12.292271
+report_005_JNJ.pdf,2026-01-19,JNJ,1131.34,Neutral,,,,,819,4,eps;revenue;pe_ratio;market_cap;,True,1,30.0,20,15,65.0,Fair,2026-04-24T00:41:12.292271
+report_015_AAPL.pdf,2023-02-19,AAPL,2056.81,Underperform,,,,,844,4,eps;revenue;pe_ratio;market_cap;,True,1,30.0,20,15,65.0,Fair,2026-04-24T00:41:12.292271
+report_006_TSLA.pdf,2022-12-01,TSLA,272.02,Outperform,,,,,826,4,eps;revenue;pe_ratio;market_cap;,True,1,30.0,20,15,65.0,Fair,2026-04-24T00:41:12.292271

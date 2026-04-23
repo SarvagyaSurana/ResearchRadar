@@ -1,0 +1,92 @@
+2026-04-24 00:41:09 | INFO     | utils.logger                   | Logger initialised → C:\Users\Sarva\OneDrive\Desktop\ResearchRadar\logs\pipeline_20260424_004109.log
+2026-04-24 00:41:09 | INFO     | pipeline.extractor             | Starting batch extraction: 36 PDFs found in C:\Users\Sarva\OneDrive\Desktop\ResearchRadar\data\raw_pdfs
+2026-04-24 00:41:09 | INFO     | pipeline.extractor             | Processing: report_001_JPM.pdf
+2026-04-24 00:41:09 | INFO     | pipeline.extractor             | Extracted report_001_JPM.pdf: 1 pages, 0 errors
+2026-04-24 00:41:09 | INFO     | pipeline.extractor             | Processing: report_001_META.pdf
+2026-04-24 00:41:09 | INFO     | pipeline.extractor             | Extracted report_001_META.pdf: 1 pages, 0 errors
+2026-04-24 00:41:09 | INFO     | pipeline.extractor             | Processing: report_001_WMT.pdf
+2026-04-24 00:41:10 | INFO     | pipeline.extractor             | Extracted report_001_WMT.pdf: 1 pages, 0 errors
+2026-04-24 00:41:10 | INFO     | pipeline.extractor             | Processing: report_002_AMZN.pdf
+2026-04-24 00:41:10 | INFO     | pipeline.extractor             | Extracted report_002_AMZN.pdf: 1 pages, 0 errors
+2026-04-24 00:41:10 | INFO     | pipeline.extractor             | Processing: report_002_HD.pdf
+2026-04-24 00:41:10 | INFO     | pipeline.extractor             | Extracted report_002_HD.pdf: 1 pages, 0 errors
+2026-04-24 00:41:10 | INFO     | pipeline.extractor             | Processing: report_002_UNH.pdf
+2026-04-24 00:41:10 | INFO     | pipeline.extractor             | Extracted report_002_UNH.pdf: 1 pages, 0 errors
+2026-04-24 00:41:10 | INFO     | pipeline.extractor             | Processing: report_003_GS.pdf
+2026-04-24 00:41:10 | INFO     | pipeline.extractor             | Extracted report_003_GS.pdf: 1 pages, 0 errors
+2026-04-24 00:41:10 | INFO     | pipeline.extractor             | Processing: report_003_HD.pdf
+2026-04-24 00:41:10 | INFO     | pipeline.extractor             | Extracted report_003_HD.pdf: 1 pages, 0 errors
+2026-04-24 00:41:10 | INFO     | pipeline.extractor             | Processing: report_003_PG.pdf
+2026-04-24 00:41:10 | INFO     | pipeline.extractor             | Extracted report_003_PG.pdf: 1 pages, 0 errors
+2026-04-24 00:41:10 | INFO     | pipeline.extractor             | Processing: report_004_AMZN.pdf
+2026-04-24 00:41:10 | INFO     | pipeline.extractor             | Extracted report_004_AMZN.pdf: 1 pages, 0 errors
+2026-04-24 00:41:10 | INFO     | pipeline.extractor             | Processing: report_004_PG.pdf
+2026-04-24 00:41:10 | INFO     | pipeline.extractor             | Extracted report_004_PG.pdf: 1 pages, 0 errors
+2026-04-24 00:41:10 | INFO     | pipeline.extractor             | Processing: report_004_UNH.pdf
+2026-04-24 00:41:10 | INFO     | pipeline.extractor             | Extracted report_004_UNH.pdf: 1 pages, 0 errors
+2026-04-24 00:41:10 | INFO     | pipeline.extractor             | Processing: report_005_AMZN.pdf
+2026-04-24 00:41:10 | INFO     | pipeline.extractor             | Extracted report_005_AMZN.pdf: 1 pages, 0 errors
+2026-04-24 00:41:10 | INFO     | pipeline.extractor             | Processing: report_005_JNJ.pdf
+2026-04-24 00:41:10 | INFO     | pipeline.extractor             | Extracted report_005_JNJ.pdf: 1 pages, 0 errors
+2026-04-24 00:41:10 | INFO     | pipeline.extractor             | Processing: report_005_PFE.pdf
+2026-04-24 00:41:10 | INFO     | pipeline.extractor             | Extracted report_005_PFE.pdf: 1 pages, 0 errors
+2026-04-24 00:41:10 | INFO     | pipeline.extractor             | Processing: report_006_CVX.pdf
+2026-04-24 00:41:10 | INFO     | pipeline.extractor             | Extracted report_006_CVX.pdf: 1 pages, 0 errors
+2026-04-24 00:41:10 | INFO     | pipeline.extractor             | Processing: report_006_TSLA.pdf
+2026-04-24 00:41:10 | INFO     | pipeline.extractor             | Extracted report_006_TSLA.pdf: 1 pages, 0 errors
+2026-04-24 00:41:10 | INFO     | pipeline.extractor             | Processing: report_006_V.pdf
+2026-04-24 00:41:11 | INFO     | pipeline.extractor             | Extracted report_006_V.pdf: 1 pages, 0 errors
+2026-04-24 00:41:11 | INFO     | pipeline.extractor             | Processing: report_007_AAPL.pdf
+2026-04-24 00:41:11 | INFO     | pipeline.extractor             | Extracted report_007_AAPL.pdf: 1 pages, 0 errors
+2026-04-24 00:41:11 | INFO     | pipeline.extractor             | Processing: report_007_HD.pdf
+2026-04-24 00:41:11 | INFO     | pipeline.extractor             | Extracted report_007_HD.pdf: 1 pages, 0 errors
+2026-04-24 00:41:11 | INFO     | pipeline.extractor             | Processing: report_008_GS.pdf
+2026-04-24 00:41:11 | INFO     | pipeline.extractor             | Extracted report_008_GS.pdf: 1 pages, 0 errors
+2026-04-24 00:41:11 | INFO     | pipeline.extractor             | Processing: report_008_META.pdf
+2026-04-24 00:41:11 | INFO     | pipeline.extractor             | Extracted report_008_META.pdf: 1 pages, 0 errors
+2026-04-24 00:41:11 | INFO     | pipeline.extractor             | Processing: report_009_BRK.pdf
+2026-04-24 00:41:11 | INFO     | pipeline.extractor             | Extracted report_009_BRK.pdf: 1 pages, 0 errors
+2026-04-24 00:41:11 | INFO     | pipeline.extractor             | Processing: report_009_MSFT.pdf
+2026-04-24 00:41:11 | INFO     | pipeline.extractor             | Extracted report_009_MSFT.pdf: 1 pages, 0 errors
+2026-04-24 00:41:11 | INFO     | pipeline.extractor             | Processing: report_010_V.pdf
+2026-04-24 00:41:11 | INFO     | pipeline.extractor             | Extracted report_010_V.pdf: 1 pages, 0 errors
+2026-04-24 00:41:11 | INFO     | pipeline.extractor             | Processing: report_010_XOM.pdf
+2026-04-24 00:41:11 | INFO     | pipeline.extractor             | Extracted report_010_XOM.pdf: 1 pages, 0 errors
+2026-04-24 00:41:11 | INFO     | pipeline.extractor             | Processing: report_011_JNJ.pdf
+2026-04-24 00:41:11 | INFO     | pipeline.extractor             | Extracted report_011_JNJ.pdf: 1 pages, 0 errors
+2026-04-24 00:41:11 | INFO     | pipeline.extractor             | Processing: report_011_MA.pdf
+2026-04-24 00:41:11 | INFO     | pipeline.extractor             | Extracted report_011_MA.pdf: 1 pages, 0 errors
+2026-04-24 00:41:11 | INFO     | pipeline.extractor             | Processing: report_012_GOOGL.pdf
+2026-04-24 00:41:11 | INFO     | pipeline.extractor             | Extracted report_012_GOOGL.pdf: 1 pages, 0 errors
+2026-04-24 00:41:11 | INFO     | pipeline.extractor             | Processing: report_012_JPM.pdf
+2026-04-24 00:41:11 | INFO     | pipeline.extractor             | Extracted report_012_JPM.pdf: 1 pages, 0 errors
+2026-04-24 00:41:11 | INFO     | pipeline.extractor             | Processing: report_013_NVDA.pdf
+2026-04-24 00:41:11 | INFO     | pipeline.extractor             | Extracted report_013_NVDA.pdf: 1 pages, 0 errors
+2026-04-24 00:41:11 | INFO     | pipeline.extractor             | Processing: report_013_WMT.pdf
+2026-04-24 00:41:11 | INFO     | pipeline.extractor             | Extracted report_013_WMT.pdf: 1 pages, 0 errors
+2026-04-24 00:41:11 | INFO     | pipeline.extractor             | Processing: report_014_CVX.pdf
+2026-04-24 00:41:12 | INFO     | pipeline.extractor             | Extracted report_014_CVX.pdf: 1 pages, 0 errors
+2026-04-24 00:41:12 | INFO     | pipeline.extractor             | Processing: report_014_XOM.pdf
+2026-04-24 00:41:12 | INFO     | pipeline.extractor             | Extracted report_014_XOM.pdf: 1 pages, 0 errors
+2026-04-24 00:41:12 | INFO     | pipeline.extractor             | Processing: report_015_AAPL.pdf
+2026-04-24 00:41:12 | INFO     | pipeline.extractor             | Extracted report_015_AAPL.pdf: 1 pages, 0 errors
+2026-04-24 00:41:12 | INFO     | pipeline.extractor             | Processing: report_015_MA.pdf
+2026-04-24 00:41:12 | INFO     | pipeline.extractor             | Extracted report_015_MA.pdf: 1 pages, 0 errors
+2026-04-24 00:41:12 | INFO     | pipeline.extractor             | Batch extraction complete: 36/36 PDFs processed successfully
+2026-04-24 00:41:12 | INFO     | pipeline.parser                | Parsed 36 reports
+2026-04-24 00:41:12 | INFO     | pipeline.transformer           | Transform started: 36 records, 11 raw columns
+2026-04-24 00:41:12 | INFO     | pipeline.transformer           | [eps] Filled 36 NaN(s) with median (nan)
+2026-04-24 00:41:12 | INFO     | pipeline.transformer           | [revenue] Filled 36 NaN(s) with median (nan)
+2026-04-24 00:41:12 | INFO     | pipeline.transformer           | [pe_ratio] Filled 36 NaN(s) with median (nan)
+2026-04-24 00:41:12 | INFO     | pipeline.transformer           | [market_cap] Filled 36 NaN(s) with median (nan)
+2026-04-24 00:41:12 | WARNING  | pipeline.transformer           | [price_target] 7 anomalies detected (IQR bounds: [3.22, 247.65])
+2026-04-24 00:41:12 | INFO     | pipeline.transformer           | Quality distribution:
+quality_label
+Fair    36
+Poor     0
+Good     0
+2026-04-24 00:41:12 | INFO     | pipeline.transformer           | Transform complete: 36 records. Avg quality score: 69.0
+2026-04-24 00:41:12 | INFO     | pipeline.loader                | CSV saved → C:\Users\Sarva\OneDrive\Desktop\ResearchRadar\data\output\research_reports_clean.csv  (36 rows)
+2026-04-24 00:41:12 | INFO     | pipeline.loader                | JSON saved → C:\Users\Sarva\OneDrive\Desktop\ResearchRadar\data\output\research_reports_clean.json  (36 rows)
+2026-04-24 00:41:12 | INFO     | pipeline.loader                | SQLite saved → C:\Users\Sarva\OneDrive\Desktop\ResearchRadar\data\output\research_radar.db  (table: research_reports, 36 rows)
+2026-04-24 00:41:12 | INFO     | pipeline.loader                | Summary report → C:\Users\Sarva\OneDrive\Desktop\ResearchRadar\data\output\pipeline_run_summary.txt
